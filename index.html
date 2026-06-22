@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroShop — Інтернет-магазин сучасної електроніки та гаджетів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <h1>ElectroShop</h1>
+                <p>Ваш надійний гід у світі високих технологій та розумних рішень</p>
+            </div>
+            
+            <div class="search-bar">
+                <form action="#" method="get" onsubmit="event.preventDefault(); alert('Пошук тимчасово недоступний (демо-версія)');">
+                    <input type="search" placeholder="Пошук гаджетів, брендів або характеристик..." aria-label="Пошук по сайту">
+                    <button type="submit">Знайти</button>
+                </form>
+            </div>
+
+            <div class="user-actions">
+                <div id="cart-preview" aria-live="polite" style="background: rgba(255,255,255,0.1); padding: 10px 15px; border-radius: 6px;">
+                    <span>🛒 Кошик: <strong id="cart-count" style="color: #e74c3c;">0</strong> шт. | <strong id="cart-sum">0</strong> грн</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Головна навігація сайту">
+            <ul>
+                <li><a href="index.html" class="active">Каталог товарів</a></li>
+                <li><a href="#promotions">Акції та знижки</a></li>
+                <li><a href="#features">Наші переваги</a></li>
+                <li><a href="about.html">Про компанію</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <aside>
+            <section class="sidebar-block">
+                <h2>Категорії товарів</h2>
+                <nav aria-label="Категорії каталогу">
+                    <ul>
+                        <li><a href="#smartphones">📱 Смартфони та гаджети</a></li>
+                        <li><a href="#laptops">💻 Ноутбуки та комп'ютери</a></li>
+                        <li><a href="#audio">🎧 Аудіотехніка та навушники</a></li>
+                        <li><a href="#accessories">🔌 Аксесуари та кабелі</a></li>
+                        <li><a href="#smart-home">🏠 Розумний будинок</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section class="sidebar-block">
+                <h2>Популярні бренди</h2>
+                <nav aria-label="Фільтр за брендами">
+                    <ul>
+                        <li><a href="#brand-apple">Apple Inc.</a></li>
+                        <li><a href="#brand-samsung">Samsung Electronics</a></li>
+                        <li><a href="#brand-xiaomi">Xiaomi Global</a></li>
+                        <li><a href="#brand-asus">ASUS ROG</a></li>
+                    </ul>
+                </nav>
+            </section>
+        </aside>
+
+        <div class="content-area">
+
+            <section class="hero-banner" id="promotions" style="background: linear-gradient(135deg, #2c3e50, #3498db); color: white; padding: 40px; border-radius: 8px; margin-bottom: 25px;">
+                <div class="hero-text">
+                    <h2 style="font-size: 2rem; margin-bottom: 10px;">Фестиваль інновацій в ElectroShop!</h2>
+                    <p style="margin-bottom: 20px; font-size: 1.1rem; max-width: 800px;">
+                        Отримайте до <strong>-20% знижки</strong> на всі флагманські смартфони та ноутбуки цього сезону. 
+                        Кожне замовлення комплектується офіційною гарантією. Можливе безвідсоткове розтермінування до 12 місяців від провідних банків України та швидка безкоштовна доставка.
+                    </p>
+                    <a href="#catalog" class="cta-button" style="display: inline-block; background: #e74c3c; color: white; text-decoration: none; padding: 12px 25px; border-radius: 4px; font-weight: bold; transition: background 0.2s;">Перейти до покупок</a>
+                </div>
+            </section>
+
+            <section class="features-grid" id="features" aria-label="Наші переваги" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-bottom: 30px;">
+                <div class="feature-item" style="background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0;">
+                    <h3>🚀 Швидка доставка</h3>
+                    <p>Доставляємо замовлення по всій території України протягом 1-2 робочих днів за допомогою Нової Пошти, або в день замовлення власною кур'єрською службою.</p>
+                </div>
+                <div class="feature-item" style="background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0;">
+                    <h3>🛡️ Офіційна гарантія</h3>
+                    <p>Усі представлені товари мають сертифікати відповідності UA-СЕ, комплексне гарантійне обслуговування від виробника терміном до 24 місяців.</p>
+                </div>
+                <div class="feature-item" style="background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0;">
+                    <h3>💬 Підтримка 24/7</h3>
+                    <p>Наші кваліфіковані технічні консультанти готові допомогти вам із вибором конфігурації техніки або налаштуванням софту у будь-який час.</p>
+                </div>
+            </section>
+
+            <section id="catalog">
+                <h2>Актуальні пропозиції каталогу</h2>
+
+                <div role="search" aria-label="Панель фільтрації та сортування товарів">
+                    <span id="filter-title">Сортування:</span>
+                    <div role="group" aria-labelledby="filter-title" id="sorting-group">
+                        <button role="radio" aria-checked="true" type="button" data-sort="low-high">Спочатку дешевші</button>
+                        <button role="radio" aria-checked="false" type="button" data-sort="high-low">Спочатку дорожчі</button>
+                        <button role="radio" aria-checked="false" type="button" data-sort="rating">За рейтингом</button>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    
+                    <div class="card-container">
+                        <article class="product-card" data-price="32000" data-rating="4.9">
+                            <div class="card-main-info">
+                                <h3 class="product-title">Смартфон Ultimate Pro 5G</h3>
+                                <p class="product-description">Флагманське інженерне рішення нового покоління. Оснащений передовим процесором з елементами штучного інтелекту, що оптимізує енергоспоживання під час тривалих ігрових сесій та важких завдань. Камера професійного рівня з оптичною стабілізацією забезпечує кінематографічну якість зйомки навіть у нічний час.</p>
+                            </div>
+                            
+                            <div class="card-spec-block">
+                                <h4>Технічні характеристики:</h4>
+                                <dl>
+                                    <dt>Екран</dt> <dd>6.7" Dynamic AMOLED 2X, 120 Гц</dd>
+                                    <dt>Процесор</dt> <dd>Snapdragon 8 Gen 3 (8 ядер, 3.4 ГГц)</dd>
+                                    <dt>Пам'ять</dt> <dd>12 ГБ LPDDR5X / 256 ГБ UFS 4.0</dd>
+                                    <dt>Акумулятор</dt> <dd>5000 мАг (Швидка зарядка 45 Вт)</dd>
+                                </dl>
+                            </div>
+                            
+                            <div class="card-buy-block">
+                                <p class="product-price">Ціна: <data value="32000">32 000 грн</data></p>
+                                <button type="button" class="buy-btn" data-id="1" data-name="Смартфон Ultimate Pro" data-price="32000">Купити</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="card-container">
+                        <article class="product-card" data-price="54500" data-rating="4.8">
+                            <div class="card-main-info">
+                                <h3 class="product-title">Ноутбук WorkStation X-16</h3>
+                                <p class="product-description">Ультимативна портативна робоча станція, спроєктована спеціально для розробників програмного забезпечення, 3D-моделлерів та дата-сайєнтистів. Ефективна двовентиляторна система охолодження гарантує стабільну роботу процесора на максимальних частотах без тротлінгу при рендерингу.</p>
+                            </div>
+                            
+                            <div class="card-spec-block">
+                                <h4>Технічні характеристики:</h4>
+                                <dl>
+                                    <dt>Процесор</dt> <dd>Intel Core i7-14700HX (20 ядер, до 5.5 ГГц)</dd>
+                                    <dt>RAM / SSD</dt> <dd>32 ГБ DDR5 5600 МГц / 1 ТБ NVMe PCIe 4.0</dd>
+                                    <dt>Відеокарта</dt> <dd>NVIDIA GeForce RTX 4060 (8 ГБ GDDR6, 115W)</dd>
+                                    <dt>Матриця</dt> <dd>16" IPS, QHD+ (2560x1600), 165 Гц, sRGB 100%</dd>
+                                </dl>
+                            </div>
+                            
+                            <div class="card-buy-block">
+                                <p class="product-price">Ціна: <data value="54500">54 500 грн</data></p>
+                                <button type="button" class="buy-btn" data-id="2" data-name="Ноутбук WorkStation X" data-price="54500">Купити</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="card-container">
+                        <article class="product-card" data-price="4200" data-rating="4.6">
+                            <div class="card-main-info">
+                                <h3 class="product-title">Навушники SoundWave Studio ANC</h3>
+                                <p class="product-description">Повнорозмірні бездротові аудіофільські навушники преміум-сегменту. Система активного гібридного шумозаглушення (ANC) відсікає до 98% зовнішніх низькочастотних шумів (метро, літак, офіс). Підтримка кодеків високої роздільної здатності LDAC та Hi-Res Audio гарантує передачу найменших нюансів треку.</p>
+                            </div>
+                            
+                            <div class="card-spec-block">
+                                <h4>Технічні характеристики:</h4>
+                                <dl>
+                                    <dt>Драйвер</dt> <dd>40-мм динамічний з титановим напиленням</dd>
+                                    <dt>Зв'язок</dt> <dd>Bluetooth 5.3 / Радіоканал 2.4 ГГц / AUX</dd>
+                                    <dt>Автономність</dt> <dd>До 45 годин (з ANC) / До 65 годин (без ANC)</dd>
+                                    <dt>Кодеки</dt> <dd>SBC, AAC, LDAC, aptX Adaptive</dd>
+                                </dl>
+                            </div>
+                            
+                            <div class="card-buy-block">
+                                <p class="product-price">Ціна: <data value="4200">4 200 грн</data></p>
+                                <button type="button" class="buy-btn" data-id="3" data-name="Навушники SoundWave" data-price="4200">Купити</button>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="news-section" style="margin-top: 40px; border-top: 1px solid #e2e8f0; padding-top: 20px;">
+                <h2>Корисні статті та блоги магазину</h2>
+                <div class="news-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 15px;">
+                    <article class="news-item" style="background: #fff; padding: 15px; border-radius: 6px; border: 1px solid #e2e8f0;">
+                        <h3>Гайд: Як правильно обрати ноутбук для програмування у 2026 році</h3>
+                        <p>Детально аналізуємо архітектурні відмінності сучасних мобільних процесорів, вплив частоти оперативної пам'яті DDR5 на швидкість збірки проєктів та чому 16 ГБ RAM уже стає мінімальним стандартом для сучасного IDE-середовища...</p>
+                        <time datetime="2026-06-20" style="font-size: 0.85rem; color: #94a3b8;">20 червня 2026</time>
+                    </article>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container" id="contacts">
+            <div class="footer-info">
+                <h3>ElectroShop ТМ</h3>
+                <p>Офіційний дистриб'ютор провідних брендів цифрової техніки. Працюємо на ринку України задля забезпечення клієнтів найнадійнішим обладнанням.</p>
+            </div>
+            <div class="footer-contacts">
+                <h3>Служба підтримки</h3>
+                <p>📞 Гаряча лінія: 0 (800) 500-600 (Безкоштовно)</p>
+                <p>✉️ Email: support@electroshop.ua</p>
+                <p>📍 Адреса: вул. Наукова, 12, м. Київ, Україна</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- 1. ФУНКЦІОНАЛ КОШИКА (Кнопка "Купити") ---
+            let totalItems = 0;
+            let totalPrice = 0;
+
+            const cartCountEl = document.getElementById('cart-count');
+            const cartSumEl = document.getElementById('cart-sum');
+            const buyButtons = document.querySelectorAll('.buy-btn');
+
+            buyButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const btn = event.currentTarget;
+                    const price = parseInt(btn.getAttribute('data-price'), 10);
+                    const name = btn.getAttribute('data-name');
+
+                    // Нарощуємо стан кошика
+                    totalItems += 1;
+                    totalPrice += price;
+
+                    // Оновлюємо відображення у шапці сайту
+                    cartCountEl.textContent = totalItems;
+                    cartSumEl.textContent = totalPrice.toLocaleString('uk-UA');
+
+                    // Візуальний ефект успішного додавання на кнопці
+                    const originalText = btn.textContent;
+                    btn.textContent = '✓ Додано';
+                    btn.style.backgroundColor = '#2ecc71';
+                    btn.disabled = true;
+
+                    setTimeout(() => {
+                        btn.textContent = originalText;
+                        btn.style.backgroundColor = '';
+                        btn.disabled = false;
+                    }, 1000);
+                });
+            });
+
+            // --- 2. ФУНКЦІОНАЛ СОРТУВАННЯ (Кнопки радіо) ---
+            const sortingButtons = document.querySelectorAll('#sorting-group button');
+            const productsGrid = document.querySelector('.products-grid');
+
+            sortingButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const currentBtn = event.currentTarget;
+
+                    // Змінюємо стани aria-checked для доступності
+                    sortingButtons.forEach(b => b.setAttribute('aria-checked', 'false'));
+                    currentBtn.setAttribute('aria-checked', 'true');
+
+                    const sortType = currentBtn.getAttribute('data-sort');
+                    
+                    // Отримуємо всі контейнери карток для сортування
+                    const cardsArray = Array.from(document.querySelectorAll('.card-container'));
+
+                    cardsArray.sort((a, b) => {
+                        const cardA = a.querySelector('.product-card');
+                        const cardB = b.querySelector('.product-card');
+                        
+                        const priceA = parseInt(cardA.getAttribute('data-price'), 10);
+                        const priceB = parseInt(cardB.getAttribute('data-price'), 10);
+                        const ratingA = parseFloat(cardA.getAttribute('data-rating'));
+                        const ratingB = parseFloat(cardB.getAttribute('data-rating'));
+
+                        if (sortType === 'low-high') {
+                            return priceA - priceB;
+                        } else if (sortType === 'high-low') {
+                            return priceB - priceA;
+                        } else if (sortType === 'rating') {
+                            return ratingB - ratingA;
+                        }
+                        return 0;
+                    });
+
+                    // Перебудовуємо елементи всередині DOM дерева відповідно до нового порядку
+                    cardsArray.forEach(card => productsGrid.appendChild(card));
+                });
+            });
+        });
+    </script>
+</body>
+</html>
